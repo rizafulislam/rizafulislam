@@ -24,7 +24,7 @@ Undergraduate researcher at [**EG Lab**](https://eg-lab.netlify.app/#group), the
 - PCB Design Training, TechFrontiers 2025, Dept. of EEE, JUST, with Walton Digi-Tech Industries (May 2025)
 
 ### 🧰 Tools
-Python · PyTorch · scikit-learn · MATLAB · DIgSILENT PowerFactory
+Python , PyTorch , scikit-learn , MATLAB , DIgSILENT PowerFactory
 
 ### 🔗 Find me
 [LinkedIn](https://www.linkedin.com/in/rizaful-islam) · [ORCID](https://orcid.org/0009-0008-3885-4761) · [Google Scholar](https://scholar.google.com/citations?user=cNc6N8cAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Md-Rizaful-Islam)
