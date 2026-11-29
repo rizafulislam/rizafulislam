@@ -12,7 +12,7 @@ Undergraduate researcher at [**EG Lab**](https://eg-lab.netlify.app/#group), the
 - Time-series forecasting with CNN, LSTM and attention models
 
 ### 🛠️ Projects
-- **B.Sc. thesis:** EMD-Driven Dynamic Power Allocation in Agricultural Electrical System With Monitoring and Fault Diagnosis
+- **B.Sc. thesis:** EMD-Driven Power Allocation and Fault Diagnosis in Agricultural Electrical Systems
 - **Li-ion battery degradation prediction** (NASA PCoE) with EMD-based hybrid deep learning models
 - **PMSM inverter fault detection & classification** using EMD + ML/DL
 - [**fourier-name-drawing**](https://github.com/rizafulislam/fourier-name-drawing): drawing রিজাফুল / RIZAFUL with Fourier series epicycles
