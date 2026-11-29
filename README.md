@@ -17,6 +17,12 @@ Undergraduate researcher at [**EG Lab**](https://eg-lab.netlify.app/#group), the
 - **PMSM inverter fault detection & classification** using EMD + ML/DL
 - [**fourier-name-drawing**](https://github.com/rizafulislam/fourier-name-drawing): drawing রিজাফুল / RIZAFUL with Fourier series epicycles
 
+### 📜 Training
+- Industrial Training (power plant), Ghorashal Training Center, BPDB (Sep 2026)
+- Industrial Training in IC Design, Ulkasemi Pvt. Ltd. (May 2026)
+- Solar System Planning, Design, Installation & Operation, 32 h, Dept. of EEE, Daffodil International University (Apr 2026)
+- PCB Design Training, TechFrontiers 2025, Dept. of EEE, JUST, with Walton Digi-Tech Industries (May 2025)
+
 ### 🧰 Tools
 Python · PyTorch · scikit-learn · MATLAB · DIgSILENT PowerFactory
 
