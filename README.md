@@ -3,6 +3,8 @@
 Final-year **Electrical and Electronic Engineering** student at **Jashore University of Science and Technology (JUST)**, Bangladesh.
 I work on **machine learning and deep learning for signal processing, time-series modeling and power-system fault diagnosis**.
 
+Undergraduate researcher at [**EG Lab**](https://eg-lab.netlify.app/#group), the Energy Grid Research Group at JUST, supervised by **Dr Mehedi Hassan**, working on *fault diagnosis in agricultural power systems*.
+
 ### 🔬 Research interests
 - Empirical Mode Decomposition (EMD / EEMD / CEEMDAN) for non-stationary signals
 - Fault detection & classification in power systems and motor drives
