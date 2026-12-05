@@ -16,6 +16,7 @@ Undergraduate researcher at [**EG Lab**](https://eg-lab.netlify.app/#group), the
 - **Li-ion battery degradation prediction** (NASA PCoE) with EMD-based hybrid deep learning models
 - **PMSM inverter fault detection & classification** using EMD + ML/DL
 - [**fourier-name-drawing**](https://github.com/rizafulislam/fourier-name-drawing): drawing রিজাফুল / RIZAFUL with Fourier series epicycles
+- [**Datalens**](https://github.com/rizafulislam/DataLens):A local data exploration app built with Python, Streamlit, and Plotly. Load CSV, Excel, or MATLAB files, check for missing values and outliers, create interactive charts, and export an HTML report.
 
 ### 📜 Training
 - Industrial Training (power plant), Ghorashal Training Center, BPDB (Sep 2026)
