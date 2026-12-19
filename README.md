@@ -24,14 +24,9 @@ I compared 12 classifiers on a public dataset of inverter faults in permanent ma
 
 When I removed the temperature channels, the Extra Trees classifier's macro-F1 dropped from **99.54% to 74.6%**. Temperature alone could identify individual recordings. That raised a question about how much the model had learned about the faults themselves.
 
-<details>
-<summary><strong>📄 ICEEICT 2027 · Three conference submissions under review as of December 2026</strong></summary>
+### Research Manuscripts
 
-- **First author** — Leakage-Free Validation of Machine Learning Models for PMSM Inverter Fault Diagnosis
-- **Co-author** — Resilient Design and Operation of a Hybrid AC/DC Solar–HESS Agricultural Virtual Power Plant
-- **Co-author** — Impact of Irrigation Pump Loading on Voltage Quality and Hosting Capacity in Rural Feeders
-
-</details>
+I have contributed to three conference manuscripts currently under review, covering machine learning for fault diagnosis, renewable energy integration and rural distribution networks.
 
 ## 🎯 Research Interests
 
